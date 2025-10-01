@@ -1,0 +1,7 @@
+{
+    "name": "Tokyo",
+    "main": { "temp": 25, "humidity": 60 },
+    "weather": [{ "description": "clear sky" }],
+    "wind": { "speed": 3.5 }
+  }
+  
